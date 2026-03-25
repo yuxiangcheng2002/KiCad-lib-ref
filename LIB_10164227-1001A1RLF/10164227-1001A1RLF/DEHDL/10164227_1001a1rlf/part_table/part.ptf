@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART '10164227_1001A1RLF'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Amphenol", "10164227-1001A1RLF" (!) = "", "101642271001A1RLF", "Other", "649-01642271001A1RLF", "https://www.mouser.co.uk/ProductDetail/Amphenol-FCI/10164227-1001A1RLF?qs=MyNHzdoqoQIc%2Fqhi8q%2FTOw%3D%3D", "Board to Board & Mezzanine Connectors BREGSTAK .04MM 100P REC 1.5MM", "https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/10164227.pdf", "1.65 mm"
+END_PART
+
+END.
